@@ -582,21 +582,21 @@ ifnb.filtered <- RunUMAP(ifnb.filtered, reduction = "harmony", dims = 1:20, redu
 ```
 
 ``` output
-13:09:22 UMAP embedding parameters a = 0.9922 b = 1.112
-13:09:22 Read 13548 rows and found 20 numeric columns
-13:09:22 Using Annoy for neighbor search, n_neighbors = 30
-13:09:22 Building Annoy index with metric = cosine, n_trees = 50
+08:59:10 UMAP embedding parameters a = 0.9922 b = 1.112
+08:59:10 Read 13548 rows and found 20 numeric columns
+08:59:10 Using Annoy for neighbor search, n_neighbors = 30
+08:59:10 Building Annoy index with metric = cosine, n_trees = 50
 0%   10   20   30   40   50   60   70   80   90   100%
 [----|----|----|----|----|----|----|----|----|----|
 **************************************************|
-13:09:23 Writing NN index file to temp file /tmp/RtmpLkYfzU/file849f2e928ad6
-13:09:23 Searching Annoy index using 1 thread, search_k = 3000
-13:09:28 Annoy recall = 100%
-13:09:28 Commencing smooth kNN distance calibration using 1 thread with target n_neighbors = 30
-13:09:29 Initializing from normalized Laplacian + noise (using RSpectra)
-13:09:29 Commencing optimization for 200 epochs, with 584980 positive edges
-13:09:29 Using rng type: pcg
-13:09:34 Optimization finished
+08:59:12 Writing NN index file to temp file /tmp/RtmpICLzmy/file18f29b36404
+08:59:12 Searching Annoy index using 1 thread, search_k = 3000
+08:59:16 Annoy recall = 100%
+08:59:16 Commencing smooth kNN distance calibration using 1 thread with target n_neighbors = 30
+08:59:17 Initializing from normalized Laplacian + noise (using RSpectra)
+08:59:18 Commencing optimization for 200 epochs, with 584980 positive edges
+08:59:18 Using rng type: pcg
+08:59:23 Optimization finished
 ```
 
 ``` r
